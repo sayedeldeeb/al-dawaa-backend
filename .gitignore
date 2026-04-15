@@ -1,0 +1,13 @@
+# NEVER commit these
+.env
+*.env
+logs/
+data/*.json
+data/*.db
+data/*.db-shm
+data/*.db-wal
+uploads/
+dist/
+node_modules/
+*.key
+*.pem
